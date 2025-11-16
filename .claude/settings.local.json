@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir /ah \"c:\\Users\\steve\\OneDrive\\Code\\myClaude\\buildClaudeUI\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
